@@ -1,0 +1,13 @@
+# DS Journey OS — Cloudflare Pages deployment
+# Deploy with: npx wrangler pages deploy dist --project-name ds-journey-os
+# or connect the repo in Cloudflare Dashboard → Pages (recommended, see DEPLOY.md).
+# Custom domain: datascience.rabindrapandit.com.np (Pages → Custom domains)
+
+name = "ds-journey-os"
+compatibility_date = "2026-12-09"
+pages_build_output_dir = "dist"
+
+# Environment variables are set in the Cloudflare Dashboard (Pages → Settings →
+# Environment variables), NOT here — never commit secrets to this file.
+#   VITE_SUPABASE_URL        https://<your-project-ref>.supabase.co
+#   VITE_SUPABASE_ANON_KEY   <your publishable anon key — NOT the service-role key>
